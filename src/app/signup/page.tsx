@@ -51,6 +51,21 @@ export default function SignUp() {
           </div>
 
           <div className="input-group">
+            <label htmlFor="role">Select Role</label>
+            <select 
+              id="role" 
+              name="role" 
+              className="input-field" 
+              required 
+              style={{ appearance: 'none', cursor: 'pointer', background: 'rgba(0,0,0,0.4)' }}
+            >
+              <option value="" disabled selected>Choose a role...</option>
+              <option value="owner">Owner</option>
+              <option value="employee">Employee</option>
+            </select>
+          </div>
+
+          <div className="input-group">
             <label htmlFor="password">Password</label>
             <input 
               type="password" 
